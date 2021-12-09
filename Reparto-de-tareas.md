@@ -1,4 +1,4 @@
-Planificación de las tablas y estructura de la base de datos + diseño de la interfaz (conjunta)
-Creación de la base de datos (David & Adrian)
-Creacion de la interfaz (Bryan)
-Funcionalidades para usuarios (Toni) 
+Planificación de las tablas y estructura de la base de datos + diseño de la interfaz (conjunta) <br>
+Creación de la base de datos (David & Adrian) <br>
+Creacion de la interfaz (Bryan) <br>
+Funcionalidades para usuarios (Toni)
