@@ -7,11 +7,11 @@ Funcionalidades para usuarios () <br>
 
 ## PLANIFICACION BASE DE DATOS
 ### Disposicion de las tablas
-- Tabla: Espai
-- Tabla intermedia: Espai x Usuari
-- Tabla: Usuari
-- Tabla: Localitzacio
 - Tabla: Imatges
+- Tabla intermedia: Espai_Imatge
+- Tabla: Espai
+- Tabla intermedia: Comentaris (Relaciona Espai y Usuaris)
+- Tabla: Usuaris
 
 ## PLANIFICACION INTERFAZ
 ### Disposicion de los frames
