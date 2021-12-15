@@ -1,8 +1,12 @@
 ## MINI PROYECTO
 
+### Distribución de las tareas
+Planificación de las tablas y estructura de la base de datos + diseño de la interfaz (conjunta) <br>
+Creación de la base de datos (David & Adrian) <br>
+Creacion de la interfaz (Bryan) <br>
+Funcionalidades para usuarios (Toni)
 
-
-### Disposicion de las tablas
+### Disposición de las tablas
 - Tabla: Imatges
 - Tabla intermedia: Espai_Imatge
 - Tabla: Espai
