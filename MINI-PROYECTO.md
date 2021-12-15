@@ -11,4 +11,6 @@ Funcionalidades para usuarios (Toni)
 - Tabla intermedia: Comentaris (Relaciona Espai y Usuaris)
 - Tabla: Usuaris
 
-### Listado de las interficies
+### Listado de las interfaces
+- Login
+- Register
