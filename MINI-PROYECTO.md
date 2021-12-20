@@ -14,3 +14,5 @@ Funcionalidades para usuarios (Toni)
 ### Listado de las interfaces
 - Login
 - Register
+- Main (Con el listado de los espacios y las funcionalidades para los usuarios)
+- Perfil Usuarios
