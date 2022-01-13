@@ -16,3 +16,7 @@ Funcionalidades para usuarios (Toni)
 - Register
 - Main (Con el listado de los espacios y las funcionalidades para los usuarios)
 - Perfil Usuarios
+
+
+### [Documentació](https://docs.google.com/document/d/1Mq-mJ4EKJR7om1q24F4yxYQhwrgdl0kO_RyuUSqwLdE/edit?usp=sharing)
+ 
